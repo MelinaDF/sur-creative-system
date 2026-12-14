@@ -1,0 +1,5 @@
+Crear una aplicación web interactiva llamada SUR — Creative System, a partir de todas las pantallas seleccionadas y diseñadas previamente en Google Stitch.
+El objetivo es convertir el diseño completo en una experiencia navegable y funcional, conservando fielmente la identidad visual, la composición, la paleta de colores, la tipografía, los íconos y la distribución de cada pantalla original.
+La aplicación debe funcionar como un escritorio digital con carpetas y ventanas. Permitir abrir y cerrar carpetas, navegar entre secciones, desplazarse verticalmente dentro de las ventanas y regresar al escritorio principal.
+Conservar todas las pantallas y sus contenidos. No rediseñar, simplificar, eliminar elementos ni inventar información. Mantener la coherencia visual entre las distintas secciones.
+El resultado debe ser una única aplicación web responsive, lista para publicarse y compartirse mediante un enlace. You can hotlink images from the html

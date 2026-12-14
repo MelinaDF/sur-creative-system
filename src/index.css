@@ -1,0 +1,228 @@
+@import "tailwindcss";
+
+@theme {
+  /* Core Brand & Editorial Colors */
+  --color-ochre: #9E8259;
+  --color-ochre-dark: #6B5535;
+  --color-ochre-ink: #6E5838;
+  --color-dock-surface: #2C2A25;
+  --color-pampa-parchment: #EBE3CE;
+
+  --color-light-primary: #4F6234;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #677B4B;
+  --color-light-on-primary-container: #FAFFE9;
+  --color-light-secondary: #466366;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #C5E6E9;
+  --color-light-on-secondary-container: #4A686B;
+  --color-light-tertiary: #98412F;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #B85844;
+  --color-light-on-tertiary-container: #FFFBFF;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #EBE3CE;
+  --color-light-on-background: #1F1C0F;
+  --color-light-surface: #F1EBDC;
+  --color-light-surface-dim: #E1DAC5;
+  --color-light-surface-bright: #FFF9ED;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FBF3DE;
+  --color-light-surface-container: #F6EDD8;
+  --color-light-surface-container-high: #F0E8D3;
+  --color-light-surface-container-highest: #EAE2CD;
+  --color-light-on-surface: #1F1C0F;
+  --color-light-surface-variant: #E1E4D5;
+  --color-light-on-surface-variant: #45483E;
+  --color-light-outline: #75786C;
+  --color-light-outline-variant: #C5C8BA;
+  --color-light-inverse-surface: #343022;
+  --color-light-inverse-on-surface: #F9F0DB;
+  --color-light-inverse-primary: #B8CE96;
+
+  /* Spacing Scale */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 24px;
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  /* Typography */
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+
+  --text-display-lg: 48px;
+  --text-display-lg--line-height: 52px;
+  --text-display-lg--letter-spacing: -1.5px;
+  --text-display-lg--font-weight: 800;
+
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 36px;
+  --text-display-lg-mobile--letter-spacing: -0.75px;
+  --text-display-lg-mobile--font-weight: 800;
+
+  --text-headline-lg: 24px;
+  --text-headline-lg--line-height: 30px;
+  --text-headline-lg--letter-spacing: -0.4px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-md: 18px;
+  --text-headline-md--line-height: 24px;
+  --text-headline-md--letter-spacing: -0.2px;
+  --text-headline-md--font-weight: 700;
+
+  --text-title-md: 15px;
+  --text-title-md--line-height: 20px;
+  --text-title-md--letter-spacing: -0.1px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-md: 13px;
+  --text-body-md--line-height: 18px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 12px;
+  --text-body-sm--line-height: 16px;
+  --text-body-sm--letter-spacing: 0px;
+  --text-body-sm--font-weight: 500;
+
+  --text-label-lg: 13px;
+  --text-label-lg--line-height: 18px;
+  --text-label-lg--letter-spacing: 0px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 14px;
+  --text-label-sm--letter-spacing: 0.2px;
+  --text-label-sm--font-weight: 600;
+
+  --text-mono-sm: 10px;
+  --text-mono-sm--line-height: 14px;
+  --text-mono-sm--letter-spacing: 0.8px;
+  --text-mono-sm--font-weight: 500;
+
+  --text-mono-xs: 9px;
+  --text-mono-xs--line-height: 12px;
+  --text-mono-xs--letter-spacing: 0.9px;
+  --text-mono-xs--font-weight: 500;
+
+  /* Transitions */
+  --transition-duration-state-change: 120ms;
+  --transition-duration-surface-enter: 220ms;
+  --transition-duration-surface-exit: 150ms;
+}
+
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.sur-hero-mark {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: clamp(72px, 11vw, 144px);
+  font-weight: 800;
+  line-height: 0.86;
+  letter-spacing: -0.055em;
+}
+
+.sur-subtitle {
+  font-family: "Instrument Sans", sans-serif;
+  font-size: clamp(20px, 2.2vw, 26px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+}
+
+/* Custom helper utilities preserved from Stitch screens */
+.text-ochre-dark { color: #6B5535; }
+.bg-ochre-dark { background-color: #7D6542; }
+.text-ochre-ink { color: #6E5838; }
+
+.paper-stack {
+  box-shadow:
+    0 1px 0 #DFD6BF,
+    4px 4px 0 #E7DEC8,
+    4px 4px 0 1px #C5C8BA;
+}
+
+.paper-stack-deep {
+  box-shadow:
+    0 1px 0 #DFD6BF,
+    4px 4px 0 #EAE2CD,
+    4px 4px 0 1px #C5C8BA,
+    8px 8px 0 #E1DAC5,
+    8px 8px 0 1px #C5C8BA;
+}
+
+/* Rastro Rural palette helpers (Project 07) */
+.rr-forest-text, .rr-text-forest { color: #315B48; }
+.rr-forest-bg, .rr-bg-forest { background-color: #315B48; }
+.rr-forest-border, .rr-border-forest { border-color: #315B48; }
+.rr-border-forest-soft { border-color: rgba(49, 91, 72, 0.25); }
+.rr-sky-bg, .rr-bg-sky { background-color: #8DB8C6; }
+.rr-border-sky { border-color: rgba(141, 184, 198, 0.55); }
+.rr-earth-bg { background-color: #9A7658; }
+.rr-bg-earth-soft { background-color: rgba(154, 118, 88, 0.14); }
+.rr-text-earth { color: #9A7658; }
+.rr-border-earth { border-color: rgba(154, 118, 88, 0.45); }
+.rr-natural-bg, .rr-bg-natural { background-color: #E9E7D9; }
+.rr-bg-natural-soft { background-color: #F4F3EB; }
+.rr-swatch-forest { background-color: #315B48; }
+.rr-swatch-sky { background-color: #8DB8C6; }
+.rr-swatch-earth { background-color: #9A7658; }
+.rr-swatch-natural { background-color: #E9E7D9; }
+
+/* La Esquina poster swatches & audit badges (Projects 10 & 11) */
+.swatch-crema { background-color: #F4E9D2; }
+.swatch-bordo { background-color: #6F1832; }
+.swatch-naranja { background-color: #E66A2C; }
+.swatch-negro { background-color: #171717; }
+.text-bordo { color: #6F1832; }
+.border-bordo { border-color: #6F1832; }
+.badge-bordo, .badge-rechazada { background-color: #6F1832; color: #F4E9D2; }
+.badge-naranja { background-color: #E66A2C; color: #FFFFFF; }
+.badge-crema { background-color: #F4E9D2; color: #171717; border-color: #C5C8BA; }
+.badge-observaciones { background-color: #FCE9DD; color: #C04A14; border-color: rgba(230, 106, 44, 0.4); }
+
+/* Subtle editorial scrollbars inside OS windows */
+.sur-scroll::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+.sur-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.sur-scroll::-webkit-scrollbar-thumb {
+  background: rgba(117, 120, 108, 0.35);
+  border-radius: 9999px;
+}
+.sur-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(117, 120, 108, 0.55);
+}

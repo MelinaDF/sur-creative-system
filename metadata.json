@@ -1,0 +1,6 @@
+{
+  "name": "SUR — Creative System",
+  "description": "Sistema Creativo SUR: escritorio digital interactivo de proyectos editoriales, fotografía, diseño con IA y desarrollo web.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
